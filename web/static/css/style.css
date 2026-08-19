@@ -892,6 +892,15 @@ body {
     border-top-color: #303030;
 }
 
+.jukebox-copyright {
+    margin: -28px 24px 30px;
+    padding: 0 0 12px;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: .04em;
+    text-align: center;
+}
+
 @media (max-width: 600px) {
     .spotify-party {
         padding-left: 0;
@@ -1155,5 +1164,11 @@ body {
     .spotify-party .sticky-player {
         left: 0;
         height: 74px;
+    }
+
+    .jukebox-copyright {
+        margin: -8px 16px 18px;
+        padding-bottom: 8px;
+        font-size: 10px;
     }
 }
