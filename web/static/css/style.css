@@ -901,6 +901,14 @@ body {
     text-align: center;
 }
 
+.made-with-love {
+    margin: 18px auto 28px;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: .04em;
+    text-align: center;
+}
+
 @media (max-width: 600px) {
     .spotify-party {
         padding-left: 0;
