@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .PartyName }} - Jukebox</title>
+  <link rel="stylesheet" href="/static/css/spotify.css">
+</head>
+<body>
+  <div class="main-container">
+    <aside class="sidebar">
+      <h3>Up Next</h3>
+      <div id="queue-list">
+        <!-- Managed dynamically by party.js -->
+      </div>
+    </aside>
+
+    <main class="content-area">
+      <h1>{{ .PartyName }}</h1>
+      <div class="search-bar-wrapper">
+        <input type="text" id="search-input" class="search-input" placeholder="Search for songs or artists..." />
+        <button id="search-btn" class="spotify-btn">Search</button>
+      </div>
+      <div id="search-results"></div>
+    </main>
+  </div>
+
+  <footer class="player-bar">
+    <div class="track-info">
+      <div id="youtube-player"></div>
+    </div>
+    <div class="controls" style="display: flex; flex-direction: column; align-items: center; gap: 8px; width: 40%;">
+      <div style="display: flex; gap: 12px;">
+        <button id="play-btn" class="spotify-btn">Play</button>
+        <button id="skip-btn" class="spotify-btn" style="background-color: var(--bg-highlight); color: var(--text-base);">Skip</button>
+      </div>
+      <input type="range" id="seek-bar" value="0" min="0" max="100">
+    </div>
+    <div class="room-actions">
+      <!-- Auxiliary room controls hook -->
+    </div>
+  </footer>
+
+  <script src="/static/js/party.js"></script>
+</body>
+</html>

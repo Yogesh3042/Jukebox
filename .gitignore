@@ -1,0 +1,32 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Go
+/bin/
+/dist/
+*.exe
+*.test
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local database / Docker data
+postgres-data/
+docker-data/
+
+# Jukebox local backups
+.jukebox_player_backup_*
+.jukebox_update_backup_*
+.player_final_backup_*
+.player_fix_*
+.youtube_api_backup_*
+
+# Local compiled binary
+/server
